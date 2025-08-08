@@ -1,0 +1,3 @@
+export const jwtConstants = {
+  secret: '875202c649f6766028407c176dc95157d9d3c8c8780bb5297e16f48177375b65',
+};
